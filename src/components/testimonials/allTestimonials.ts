@@ -11,7 +11,7 @@ export type Testimonial = {
 
 
 const allTestimonials : Testimonial[] = [
-    // Highest Id: 9
+    // Highest Id: 10
     {
         id: "1",
         name: "Al Salt Al Bahri",
@@ -51,6 +51,14 @@ const allTestimonials : Testimonial[] = [
         country: "Egypt",
         countryCode: "eg",
         textAr: "خمس نجوم في التعامل والجودة والتسليم في الموعد والاحترافية",
+    },
+    {
+        id: "10",
+        name: "Dr. Muhammad Yacob",
+        title: "NeuroCure",
+        country: "Austria",
+        countryCode: "at",
+        textAr: "ممتاز من كل النواحي",
     },
     {
         id: "5",

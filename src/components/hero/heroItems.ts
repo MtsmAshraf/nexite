@@ -215,8 +215,8 @@ const heroItems : HeroItemT[] = [
             },
         ],
         clientStars: [1,2,3,4,5],
-        clientRatingAr: "",
-        clientRatingEn: "",
+        clientRatingAr: "ممتاز من كل النواحي",
+        clientRatingEn: "Excellent in every aspect",
         itemColor: "#c2bb92"
     },
     {
