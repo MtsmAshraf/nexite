@@ -183,7 +183,7 @@ const heroItems : HeroItemT[] = [
         id: "12",
         title: "NeuroCure",
         description: "A website for a Neurology clinic in Vienna of Dr. Muhammed Yacob ",
-        href: "https://neurocure.vercel.app/",
+        href: "https://www.neurocure.at/",
         projectLogo: neuroCureLogo,
         src: neuroCure,
         alt: "NeuroCure - A website for a Neurology clinic in Vienna of Dr. Muhammed Yacob",

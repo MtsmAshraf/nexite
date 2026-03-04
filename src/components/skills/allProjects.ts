@@ -54,7 +54,7 @@ const allProjects : Project[] = [
     {
         id: "20",
         title: "NeuroCure",
-        link: "https://neurocure.vercel.app/",
+        link: "https://www.neurocure.at/",
         img: neuroCure
     },
     {
