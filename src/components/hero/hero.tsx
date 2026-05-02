@@ -95,7 +95,7 @@ const Hero = () => {
                                     <p>
                                         {item.clientRatingEn}
                                     </p>
-                                    <p className="arabic">
+                                    <p className="arabic" style={{borderTop: `1px solid ${item.itemColor}` }}>
                                         {item.clientRatingAr}
                                     </p>
                                 </div>

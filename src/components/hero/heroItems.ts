@@ -12,6 +12,9 @@ import image17 from "../../../public/assets/images/logos/icons8-github-light.svg
 import image19 from "../../../public/assets/images/logos/react-2.svg"
 import image20 from "../../../public/assets/images/logos/icons8-next.js-100.png"
 import image21 from "../../../public/assets/images/logos/logo-typescript.svg"
+import image22 from "../../../public/assets/images/logos/tailwind-css.svg"
+import image23 from "../../../public/assets/images/logos/vercel-icon.svg"
+import image24 from "../../../public/assets/images/logos/Motion_Logo_0.svg"
 import wordpress from "../../../public/assets/images/logos/wordpress-icon.svg"
 import elementor from "../../../public/assets/images/logos/elementor-icon.svg"
 import hostinger from "../../../public/assets/images/logos/hostinger.svg"
@@ -26,6 +29,7 @@ import byteStore from "../../../public/assets/images/byte-store.png"
 import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmedizin.jpg"
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
+import neoBone from "../../../public/assets/images/neo-bone.jpg"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -41,6 +45,7 @@ import byteStoreLogo from "../../../public/assets/images/byte-store-logo.png"
 import schilddruesenmedizinLogo from "../../../public/assets/images/schilddruesenmedizin-logo.webp"
 import neuroCureLogo from "../../../public/assets/images/neurocure-logo.png"
 import amgoeLogo from "../../../public/assets/images/AMGOE-logo.png"
+import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 
 
 type TechUsed = {
@@ -66,7 +71,7 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 13
+    // hightest id => 14
     {
         id: "5",
         title: "Abdalfttah Academy",
@@ -218,6 +223,51 @@ const heroItems : HeroItemT[] = [
         clientRatingAr: "ممتاز من كل النواحي",
         clientRatingEn: "Excellent in every aspect",
         itemColor: "#c2bb92"
+    },
+    {
+        id: "14",
+        title: "Neo Bone",
+        description: "website for Neo Bone, for Oral and maxillofacial appliances ",
+        href: "https://www.neo-bone.com/",
+        projectLogo: neoBoneLogo,
+        src: neoBone,
+        alt: "Neo Bone - website for Neo Bone, for Oral and maxillofacial appliances",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "Tailwindcss",
+                imgSrc: image22
+            },
+            {
+                id: "3",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "4",
+                name: "Github",
+                imgSrc: image17
+            },
+            {
+                id: "5",
+                name: "Vercel",
+                imgSrc: image23
+            },
+            {
+                id: "6",
+                name: "Framer Motion",
+                imgSrc: image24
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "",
+        clientRatingEn: "",
+        itemColor: "#2347a9"
     },
     {
         id: "11",

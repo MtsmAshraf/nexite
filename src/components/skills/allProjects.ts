@@ -21,6 +21,7 @@ import byteStore from "../../../public/assets/images/byte-store.png"
 import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmedizin.jpg"
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
+import neoBone from "../../../public/assets/images/neo-bone.jpg"
 
 
 export type Project = {
@@ -32,7 +33,7 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 21
+    // hightest id => 22
     {
         id: "13",
         title: "Abdalfttah Academy",
@@ -56,6 +57,12 @@ const allProjects : Project[] = [
         title: "NeuroCure",
         link: "https://www.neurocure.at/",
         img: neuroCure
+    },
+    {
+        id: "22",
+        title: "Neo Bone",
+        link: "https://www.neo-bone.com/",
+        img: neoBone
     },
     {
         id: "19",
