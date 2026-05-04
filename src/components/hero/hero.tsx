@@ -158,7 +158,10 @@ export default function ProjectSlider() {
         onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
         onTouchEnd={(e) => {
           const dx = touchX.current - e.changedTouches[0].clientX;
-          if (Math.abs(dx) > 40) dx > 0 ? next() : prev();
+          if (Math.abs(dx) > 40) {
+            if (dx > 0) next();
+            else prev();
+          }
         }}
       >
         {heroItems.map((item, i) => {
