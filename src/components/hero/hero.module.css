@@ -419,6 +419,12 @@
 }
 
 .star {
+  color: #a3a3a3;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.starFilled {
   color: #f5c518;
   font-size: 13px;
   line-height: 1;
