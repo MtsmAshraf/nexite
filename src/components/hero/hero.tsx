@@ -125,7 +125,7 @@ export default function ProjectSlider() {
                   <div className={styles.rating}>
                     <div className={styles.stars}>
                       {[1, 2, 3, 4, 5].map((_, idx) => (
-                        idx < 4 ? (
+                        idx < item.clientStars[item.clientStars.length - 1] ? (
                           <span key={idx} className={styles.starFilled}>★</span>
                         ) : (
                           <span key={idx} className={styles.star}>★</span>
