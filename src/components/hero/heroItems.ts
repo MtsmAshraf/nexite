@@ -4,7 +4,7 @@ import image1 from "../../../public/assets/images/thrive-ai.webp"
 import image2 from "../../../public/assets/images/triple-clean.webp"
 import image3 from "../../../public/assets/images/al-assema.webp"
 import image4 from "../../../public/assets/images/smart-generation.webp"
-// import image5 from "../../../public/assets/images/abdelfttah-academy.webp"
+import image5 from "../../../public/assets/images/abdelfttah-academy.webp"
 import image14 from "../../../public/assets/images/logos/html-5-logo.svg"
 import image15 from "../../../public/assets/images/logos/Official_CSS_new_Logo.png"
 import image16 from "../../../public/assets/images/logos/logo-javascript.svg"
@@ -33,7 +33,7 @@ import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
 
 
-// import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
+import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
 import elNaggarLogo from "../../../public/assets/images/alnggar-logo.svg" 
 import thriveAiLogo from "../../../public/assets/images/Thrive Ai-01.png"
 import alAssemaLogo from "../../../public/assets/images/logo-removebg.webp"
@@ -73,48 +73,48 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 14
-    // {
-    //     id: "5",
-    //     title: "Abdalfttah Academy",
-    //     description: "An Educational website for registering and selling the courses of the passionate PhD candidate Mohmed Abdalfttah, in the field of biology and bioinformatics.",
-    //     note: "",
-    //     href: "https://www.abdalfttah-academy.com/",
-    //     projectLogo: abdelfttahLogo,
-    //     src: image5,
-    //     alt: "Abdalfttah Academy project",
-    //     techUsed: [
-    //         {
-    //             id: "1",
-    //             name: "Next.js",
-    //             imgSrc: image20
-    //         },
-    //         {
-    //             id: "2",
-    //             name: "HTML",
-    //             imgSrc: image14
-    //         },
-    //         {
-    //             id: "3",
-    //             name: "CSS",
-    //             imgSrc: image15
-    //         },
-    //         {
-    //             id: "4",
-    //             name: "TypeScript",
-    //             imgSrc: image21
-    //         },
-    //         {
-    //             id: "5",
-    //             name: "Github",
-    //             imgSrc: image17
-    //         },
-    //     ],
-    //     clientStars: [1,2,3,4,5],
-    //     clientRatingAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!",
-    //     clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
-    //     itemColor: "#415ede"
-    // },
+    // hightest id => 15
+    {
+        id: "5",
+        title: "Abdalfttah Academy",
+        description: "An Educational website for registering and selling the courses of the passionate PhD candidate Mohmed Abdalfttah, in the field of biology and bioinformatics.",
+        note: "",
+        href: "https://abdalfttah-academy.vercel.app/",
+        projectLogo: abdelfttahLogo,
+        src: image5,
+        alt: "Abdalfttah Academy project",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "HTML",
+                imgSrc: image14
+            },
+            {
+                id: "3",
+                name: "CSS",
+                imgSrc: image15
+            },
+            {
+                id: "4",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "5",
+                name: "Github",
+                imgSrc: image17
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!",
+        clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
+        itemColor: "#415ede"
+    },
     {
         id: "15",
         title: "Layer X Creations",
