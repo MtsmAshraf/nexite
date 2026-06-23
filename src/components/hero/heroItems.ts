@@ -141,7 +141,7 @@ const heroItems : HeroItemT[] = [
             }
         ],
         clientStars: [1,2,3,4,5],
-        clientRatingAr: "",
+        clientRatingAr: "عمل احترافي رائع، سريع الاستجابة، ومتعاون للغاية. قدم المشروع في الوقت المحدد وتجاوز توقعاتنا. أوصي به بشدة!",
         clientRatingEn: "Great work, very professional and responsive. Delivered the project on time and exceeded our expectations. Highly recommended!",
         itemColor: "#0f418e"
     },
