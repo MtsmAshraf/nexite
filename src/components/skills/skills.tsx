@@ -85,7 +85,7 @@ const Skills = () => {
                 ideas and catergories.
                 </p>
                 <button className='main-button' onClick={() => {openWork()}}>
-                    <span>Check them out!</span>
+                    <span>See All Projects!</span>
                     <FontAwesomeIcon icon={faArrowRight} />
                 </button>
             </div>

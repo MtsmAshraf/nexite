@@ -22,6 +22,7 @@ import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmed
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
+import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 
 
 export type Project = {
@@ -33,7 +34,7 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 22
+    // hightest id => 23
     {
         id: "13",
         title: "Abdalfttah Academy",
@@ -59,6 +60,12 @@ const allProjects : Project[] = [
         img: neuroCure
     },
     {
+        id: "23",
+        title: "Elnagar Transportation",
+        link: "https://www.elnagartravel.com/",
+        img: elnagar
+    },
+    {
         id: "22",
         title: "Neo Bone",
         link: "https://www.neo-bone.com/",
@@ -69,6 +76,12 @@ const allProjects : Project[] = [
         title: "Schilddrüsenmedizin",
         link: "https://www.schilddruesenmedizin.at",
         img: schilddruesenmedizin
+    },
+    {
+        id: "3",
+        title: "Smart Generation",
+        link: "https://smartgeneration-eg.com",
+        img: smartGeneration
     },
     {
         id: "21",
@@ -99,12 +112,6 @@ const allProjects : Project[] = [
         title: "Al Mahdy",
         link: "https://almahdy-eg.com/",
         img: alMahdy
-    },
-    {
-        id: "3",
-        title: "Smart Generation",
-        link: "https://smartgeneration-eg.com",
-        img: smartGeneration
     },
     {
         id: "4",

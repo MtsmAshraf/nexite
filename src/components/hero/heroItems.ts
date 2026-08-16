@@ -30,6 +30,7 @@ import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmed
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
+import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -46,6 +47,7 @@ import schilddruesenmedizinLogo from "../../../public/assets/images/schilddruese
 import neuroCureLogo from "../../../public/assets/images/neurocure-logo.png"
 import amgoeLogo from "../../../public/assets/images/AMGOE-logo.png"
 import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
+import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
 
 
 type TechUsed = {
@@ -71,7 +73,7 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 14
+    // hightest id => 15
     {
         id: "5",
         title: "Abdalfttah Academy",
@@ -223,6 +225,51 @@ const heroItems : HeroItemT[] = [
         clientRatingAr: "ممتاز من كل النواحي",
         clientRatingEn: "Excellent in every aspect",
         itemColor: "#c2bb92"
+    },
+    {
+        id: "15",
+        title: "Elnagar Transportation",
+        description: "website for Elnagar Transportation",
+        href: "https://www.elnagartravel.com/",
+        projectLogo: elnagarLogo,
+        src: elnagar,
+        alt: "Elnagar Transportation - a company for transportation and travel services in Egypt",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "Tailwindcss",
+                imgSrc: image22
+            },
+            {
+                id: "3",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "4",
+                name: "Github",
+                imgSrc: image17
+            },
+            {
+                id: "5",
+                name: "Vercel",
+                imgSrc: image23
+            },
+            {
+                id: "6",
+                name: "Framer Motion",
+                imgSrc: image24
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "",
+        clientRatingEn: "",
+        itemColor: "#2347a9"
     },
     {
         id: "14",
