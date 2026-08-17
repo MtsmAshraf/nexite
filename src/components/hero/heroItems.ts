@@ -31,6 +31,7 @@ import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
+import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -48,6 +49,8 @@ import neuroCureLogo from "../../../public/assets/images/neurocure-logo.png"
 import amgoeLogo from "../../../public/assets/images/AMGOE-logo.png"
 import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
+
+import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
 
 
 type TechUsed = {
@@ -73,13 +76,13 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 15
+    // hightest id => 16
     {
         id: "5",
         title: "Abdalfttah Academy",
         description: "An Educational website for registering and selling the courses of the passionate PhD candidate Mohmed Abdalfttah, in the field of biology and bioinformatics.",
         note: "",
-        href: "https://www.abdalfttah-academy.com/",
+        href: "https://abdalfttah-academy.vercel.app/",
         projectLogo: abdelfttahLogo,
         src: image5,
         alt: "Abdalfttah Academy project",
@@ -114,6 +117,36 @@ const heroItems : HeroItemT[] = [
         clientRatingAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!",
         clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
         itemColor: "#415ede"
+    },
+    {
+        id: "15",
+        title: "Layer X Creations",
+        description: "A website for Layer X Creations, a company specialized in creating and selling 3D printed products in Egypt",
+        href: "https://layerx-creations.com/",
+        projectLogo: layerxCreationsLogo,
+        src: layerXCreations,
+        alt: "Layer X Creations Project",
+        techUsed: [
+            {
+                id: "1",
+                name: "WordPress",
+                imgSrc: wordpress
+            },
+            {
+                id: "2",
+                name: "Elementor",
+                imgSrc: elementor
+            },
+            {
+                id: "3",
+                name: "Hostinger",
+                imgSrc: hostinger
+            }
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "عمل احترافي رائع، سريع الاستجابة، ومتعاون للغاية. قدم المشروع في الوقت المحدد وتجاوز توقعاتنا. أوصي به بشدة!",
+        clientRatingEn: "Great work, very professional and responsive. Delivered the project on time and exceeded our expectations. Highly recommended!",
+        itemColor: "#0f418e"
     },
     {
         id: "10",
@@ -227,7 +260,7 @@ const heroItems : HeroItemT[] = [
         itemColor: "#c2bb92"
     },
     {
-        id: "15",
+        id: "16",
         title: "Elnagar Transportation",
         description: "website for Elnagar Transportation",
         href: "https://www.elnagartravel.com/",

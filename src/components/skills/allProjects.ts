@@ -22,8 +22,8 @@ import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmed
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
+import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
-
 
 export type Project = {
     id: string,
@@ -34,12 +34,18 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 23
+    // hightest id => 24
     {
         id: "13",
         title: "Abdalfttah Academy",
-        link: "https://www.abdalfttah-academy.com/",
+        link: "https://abdalfttah-academy.vercel.app/",
         img: abdalfttahAcademy
+    },
+    {
+        id: "23",
+        title: "Layer X Creations",
+        link: "https://layerx-creations.com/",
+        img: layerxCreations
     },
     {
         id: "18",
@@ -60,7 +66,7 @@ const allProjects : Project[] = [
         img: neuroCure
     },
     {
-        id: "23",
+        id: "24",
         title: "Elnagar Transportation",
         link: "https://www.elnagartravel.com/",
         img: elnagar

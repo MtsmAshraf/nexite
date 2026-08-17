@@ -11,7 +11,7 @@ export type Testimonial = {
 
 
 const allTestimonials : Testimonial[] = [
-    // Highest Id: 10
+    // Highest Id: 11
     {
         id: "1",
         name: "Al Salt Al Bahri",
@@ -91,7 +91,17 @@ const allTestimonials : Testimonial[] = [
         country: "Egypt",
         countryCode: "eg",
         textAr: "ممتاز"
+    },
+    {
+        id: "11",
+        name: "Mostafa Kamel",
+        title: "Layer X Creations - CEO",
+        country: "Egypt",
+        countryCode: "eg",
+        textAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!"
+
     }
+
 ]
 
 export default allTestimonials;
