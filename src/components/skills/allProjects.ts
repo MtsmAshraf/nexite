@@ -24,6 +24,7 @@ import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
+import nova from "../../../public/assets/images/NOVA.jpeg"
 
 export type Project = {
     id: string,
@@ -34,8 +35,13 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 24
+    // hightest id => 25
     {
+        id: "25",
+        title: "NOVA",
+        link: "https://nova-eight-eosin.vercel.app/",
+        img: nova
+    },{
         id: "13",
         title: "Abdalfttah Academy",
         link: "https://abdalfttah-academy.vercel.app/",

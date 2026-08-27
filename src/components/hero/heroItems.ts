@@ -32,6 +32,7 @@ import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
+import nova from "../../../public/assets/images/NOVA.jpeg"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -49,8 +50,9 @@ import neuroCureLogo from "../../../public/assets/images/neurocure-logo.png"
 import amgoeLogo from "../../../public/assets/images/AMGOE-logo.png"
 import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
-
 import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
+import novaLogo from "../../../public/assets/images/nova-logo.png"
+
 
 
 type TechUsed = {
@@ -76,7 +78,48 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 16
+    // hightest id => 17
+    {
+        id: "17",
+        title: "NOVA",
+        description: "E-Commerce website for NOVA, a company specialized in selling the latest fashion trends.",
+        note: "",
+        href: "https://nova-eight-eosin.vercel.app/",
+        projectLogo: novaLogo,
+        src: nova,
+        alt: "NOVA project",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "Tailwindcss",
+                imgSrc: image14
+            },
+            {
+                id: "4",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "5",
+                name: "Github",
+                imgSrc: image17
+            },
+            {
+                id: "3",
+                name: "Framer Motion",
+                imgSrc: image15
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!",
+        clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
+        itemColor: "#415ede"
+    },
     {
         id: "5",
         title: "Abdalfttah Academy",
