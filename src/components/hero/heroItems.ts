@@ -33,6 +33,7 @@ import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
 import nova from "../../../public/assets/images/NOVA.jpeg"
+import gictStore from "../../../public/assets/images/gict.png"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -52,6 +53,7 @@ import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
 import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
 import novaLogo from "../../../public/assets/images/nova-logo.png"
+import gictStoreLogo from "../../../public/assets/images/gict-logo.png"
 
 
 
@@ -78,7 +80,7 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 17
+    // hightest id => 18
     {
         id: "17",
         title: "NOVA",
@@ -199,6 +201,36 @@ const heroItems : HeroItemT[] = [
         projectLogo: byteStoreLogo,
         src: byteStore,
         alt: "Byte Store Project",
+        techUsed: [
+            {
+                id: "1",
+                name: "WordPress",
+                imgSrc: wordpress
+            },
+            {
+                id: "2",
+                name: "Elementor",
+                imgSrc: elementor
+            },
+            {
+                id: "3",
+                name: "Hostinger",
+                imgSrc: hostinger
+            }
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "",
+        clientRatingEn: "",
+        itemColor: "#1c3055"
+    },
+    {
+        id: "18",
+        title: "GICT Store",
+        description: "A PC store, specialized in PCs and laptops, B2B mainly, and their accessories ",
+        href: "https://gict-eng.com/",
+        projectLogo: gictStoreLogo,
+        src: gictStore,
+        alt: "GICT Store Project",
         techUsed: [
             {
                 id: "1",

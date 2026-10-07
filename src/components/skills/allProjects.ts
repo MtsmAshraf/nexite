@@ -25,6 +25,7 @@ import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import nova from "../../../public/assets/images/NOVA.jpeg"
+import gictStore from "../../../public/assets/images/gict.png"
 
 export type Project = {
     id: string,
@@ -35,7 +36,7 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 25
+    // hightest id => 26
     {
         id: "25",
         title: "NOVA",
@@ -58,6 +59,12 @@ const allProjects : Project[] = [
         title: "Byte Store",
         link: "https://byte-eg.com/",
         img: byteStore
+    },
+    {
+        id: "26",
+        title: "GICT Store",
+        link: "https://gict-eng.com/",
+        img: gictStore
     },
     {
         id: "1",
