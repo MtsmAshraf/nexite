@@ -43,7 +43,7 @@ const SocialUl = () => {
             </a>
         </li>
         <li>
-            <a target="_blank" href="https://www.linkedin.com/in/motasim-ashraf-018827324" title='Linkedin'>
+            <a target="_blank" href="https://www.linkedin.com/in/moatasim-ashraf-87b203443/" title='Linkedin'>
             <FontAwesomeIcon icon={faLinkedinIn} />
             </a>
         </li>
