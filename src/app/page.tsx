@@ -7,7 +7,6 @@ import Landing from "@/components/landing/landing";
 import Hero from "@/components/hero/hero";
 import Skills from "@/components/skills/skills";
 import Testimonials from "@/components/testimonials/testimonials";
-import Header from "@/components/header/header";
 import Nav from "@/components/nav/nav";
 import Contact from "@/components/contact/contact";
 import Footer from "@/components/footer/footer";
@@ -25,7 +24,7 @@ export default function Home() {
         
         <Loader />
         {/* <HScrollbar /> */}
-        <Header />
+        {/* <Header /> */}
         <Nav />
         <Landing />
         <Hero />
