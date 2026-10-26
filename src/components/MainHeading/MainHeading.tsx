@@ -1,14 +1,17 @@
 import React from 'react'
-import "./main-heading.css"
+import styles from './main-heading.module.css'
+
 const MainHeading = ({
-    children,
-    scrolled
-} : {
-    children: React.ReactNode,
-    scrolled: boolean
+  children,
+  scrolled,
+}: {
+  children: React.ReactNode
+  scrolled: boolean
 }) => {
   return (
-    <h1 className={scrolled ? 'main-heading scrolled' : 'main-heading'}>{children}</h1>
+    <h2 className={`${styles.heading} ${scrolled ? styles.scrolled : ''}`}>
+      {children}
+    </h2>
   )
 }
 

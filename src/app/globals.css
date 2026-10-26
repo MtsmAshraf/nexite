@@ -5,7 +5,7 @@
 :root{
   --main-color:#0a0a0a;
   --main-color-semi: #0a0a0aae;
-  --sec-color:#5e5e5e;
+  --sec-color: #5b9cff;;
   --sec-color-trans:#5e5e5eaa;
   --label-color: #aaa;
   --text-color: #fff;
@@ -16,6 +16,16 @@
   --error-color: #f01010;
   --main-transition: all 0.1s 0s cubic-bezier(0.47, 0, 0.745, 0.715);
   transition: cubic-bezier(0.47, 0, 0.745, 0.715);
+   --bg: #070b1c;
+  --text: #eaf0ff;
+  --muted: #a9b6da;
+  --blue: #4f8cff;
+  --violet: #7c5cff;
+  --teal: #2dd4bf;
+  --amber: #ffc857;
+  --mint: #7ee0b5;
+  --glass-border: rgba(255, 255, 255, 0.14);
+
 }
 /* end vars */
 /* start global rules */

@@ -30,7 +30,6 @@ export default function Home() {
         <Landing />
         <Hero />
         <Skills />
-        {/* <SwiperC /> */}
         <Testimonials />
         <Contact />
         <Footer />

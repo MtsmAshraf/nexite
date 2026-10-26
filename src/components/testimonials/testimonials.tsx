@@ -1,112 +1,132 @@
-import { faChevronLeft, faChevronRight, faQuoteLeft } from '@fortawesome/free-solid-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+'use client'
 import Image from 'next/image'
+import { IBM_Plex_Sans_Arabic } from 'next/font/google'
 import React, { useEffect, useRef, useState } from 'react'
-import 'swiper/css';
-import 'swiper/css/navigation';
-import 'swiper/css/pagination';
-import 'swiper/css/bundle';
-import 'swiper/css/effect-cards';
-import "./testimonials.css"
-import allTestimonials, { Testimonial } from './allTestimonials'
+import 'swiper/css'
 import { Swiper, SwiperSlide } from 'swiper/react'
-import { Autoplay, EffectCoverflow, Navigation, Pagination } from 'swiper/modules'
-import MainHeading from '../MainHeading/MainHeading';
+import { Autoplay } from 'swiper/modules'
+import type { Swiper as SwiperType } from 'swiper'
+import styles from './testimonials.module.css'
+
+import allTestimonials, { Testimonial } from './allTestimonials'
+import MainHeading from '../MainHeading/MainHeading'
+
+// clean, modern Arabic typeface that pairs well with a tech UI
+const arabicFont = IBM_Plex_Sans_Arabic({
+  subsets: ['arabic'],
+  weight: ['400', '500', '600'],
+  display: 'swap',
+})
+const hasArabic = (text?: string) => !!text && /[\u0600-\u06FF]/.test(text)
+
 const Testimonials = () => {
-    const testimonials: any = useRef()
-    const [testiScrolled, setTestiScrolled] = useState(false)
-    const scrollTestiSection = () => {
-        if(testimonials.current){
-            if(testimonials.current.offsetTop <= window.scrollY + 400){
-                setTestiScrolled(true)
-            }else{
-                setTestiScrolled(false)
-            }
+  const sectionRef = useRef<HTMLElement>(null)
+  const swiperRef = useRef<SwiperType | null>(null)
+  const [scrolled, setScrolled] = useState(false)
+  const [active, setActive] = useState(0)
+
+  // reveal once, when the section enters the viewport
+  useEffect(() => {
+    const el = sectionRef.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setScrolled(true)
+          observer.disconnect()
         }
-    }
-    useEffect(() => {
-        window.addEventListener("scroll", scrollTestiSection)
-    },[])
+      },
+      { threshold: 0.2 }
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
   return (
-    <section ref={testimonials} className={testiScrolled ? "testimonials" + " " + "testiScrolled" : "testimonials"} id="testimonials">
-        <div className="overlay" />
-        <MainHeading scrolled={testiScrolled}>Testimonials</MainHeading>
-        <div className="container">
-            <div className="content">
-                <Swiper
-                    loop
-                    autoplay={{
-                        delay: 7000,
-                    }}
-                    slidesPerView= {1}
-                    spaceBetween={80}
-                    pagination={{
-                        clickable: true,
-                        el: `.pagination`
-                    }}
-                    modules={[Navigation, Pagination, Autoplay, EffectCoverflow]}
-                    navigation={{
-                        nextEl: `.featured-swiper-button-next`,
-                        prevEl: `.featured-swiper-button-prev`
-                    }}
-                    grabCursor={true}
-                    effect={'coverflow'}
-                    centeredSlides={true}
-                    coverflowEffect={{
-                        rotate: 50,
-                        stretch: 0,
-                        depth: 100,
-                        modifier: 1,
-                        slideShadows: true,
-                    }}
-                    className={`mySwiperProd`}
-                    autoHeight={true}
-                    > 
-                        {
-                            allTestimonials.map((testimonial: Testimonial) => {
-                                const flag = `https://flagcdn.com/w2560/${testimonial.countryCode.toLocaleLowerCase()}.png`
-                                return(
-                                    <SwiperSlide key={testimonial.id} className={"SwiperSlide"}>
-                                        <div className='person'>
-                                            <span className="qoute-icon">
-                                                <FontAwesomeIcon icon={faQuoteLeft} />
-                                            </span>
-                                            <div className="img">
-                                                <Image src={flag} alt={`${testimonial.country} flag image`} loading={"lazy"} width={2500} height={2500}></Image>
-                                            </div>
-                                            {
-                                                testimonial.textEn ? <p>{testimonial.textEn}</p> : null 
-                                            }
-                                            {
-                                                testimonial.textAr ? <p className="arabic">{testimonial.textAr}</p> : null 
-                                            }
-                                            <div className="person-info">
-                                                <span className="person-name">
-                                                    {testimonial.name}
-                                                </span>
-                                                <span className="person-title">
-                                                    {testimonial.title}
-                                                </span>
-                                            </div>
-                                        </div>
-                                    </SwiperSlide>
-                                )
-                            })
-                        }
-                </Swiper>
-                <div className={"pagination-div"}>
-                    <div className={`pagination`}></div>
-                </div>
-                <div className={"btns"}>
-                    <button className={`featured-swiper-button-prev`}>
-                        <FontAwesomeIcon icon={faChevronLeft} />
-                    </button>
-                    <button className={`featured-swiper-button-next`}>
-                        <FontAwesomeIcon icon={faChevronRight} />
-                    </button>
-                </div>
-            </div>
+    <section
+      ref={sectionRef}
+      className={`${styles.testimonials} ${scrolled ? styles.in : ''}`}
+      id="testimonials"
+    >
+      <div className={styles.backdrop} aria-hidden="true">
+        <span className={`${styles.orb} ${styles.orbA}`} />
+        <span className={`${styles.orb} ${styles.orbB}`} />
+      </div>
+
+      <div className={styles.head}>
+        <MainHeading scrolled={scrolled}>Testimonials</MainHeading>
+      </div>
+
+      <div className={`${styles.stage} ${styles.reveal}`} style={{ '--d': '0.1s' } as React.CSSProperties}>
+        <Swiper
+          className={styles.slider}
+          modules={[Autoplay]}
+          loop
+          centeredSlides
+          slidesPerView="auto"
+          spaceBetween={20}
+          grabCursor
+          slideToClickedSlide
+          loopAdditionalSlides={2}
+          autoplay={{ delay: 7000, disableOnInteraction: false, pauseOnMouseEnter: true }}
+          speed={700}
+          onSwiper={(swiper) => {
+            swiperRef.current = swiper
+            // respect the user's motion preference
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+              swiper.autoplay?.stop()
+            }
+          }}
+          onSlideChange={(swiper) => setActive(swiper.realIndex)}
+        >
+          {allTestimonials.map((t: Testimonial) => {
+            const flag = `https://flagcdn.com/w160/${t.countryCode.toLowerCase()}.png`
+            return (
+              <SwiperSlide key={t.id} className={styles.slide}>
+                <figure className={`${styles.glass} ${styles.card}`}>
+                  <div className={styles.origin}>
+                    <Image src={flag} alt="" width={36} height={27} className={styles.flag} loading="lazy" />
+                    <span>{t.country}</span>
+                  </div>
+
+                  <blockquote className={styles.quote}>
+                    {t.textEn ? <p>{t.textEn}</p> : null}
+                    {t.textAr ? <p className={`${styles.arabic} ${arabicFont.className}`} dir="rtl" lang="ar">{t.textAr}</p> : null}
+                  </blockquote>
+
+                  <figcaption className={styles.person}>
+                    <span className={`${styles.name} ${hasArabic(t.name) ? arabicFont.className : ''}`}>{t.name}</span>
+                    <span className={`${styles.role} ${hasArabic(t.title) ? arabicFont.className : ''}`}>{t.title}</span>
+                  </figcaption>
+                </figure>
+              </SwiperSlide>
+            )
+          })}
+        </Swiper>
+      </div>
+
+      <div className={`${styles.controls} ${styles.reveal}`} style={{ '--d': '0.3s' } as React.CSSProperties}>
+        <button type="button" className={styles.navBtn} onClick={() => swiperRef.current?.slidePrev()}>
+          Previous
+        </button>
+
+        <div className={styles.dots} role="group" aria-label="Choose testimonial">
+          {allTestimonials.map((t: Testimonial, i) => (
+            <button
+              key={t.id}
+              type="button"
+              className={`${styles.dot} ${i === active ? styles.dotActive : ''}`}
+              aria-label={`Show testimonial ${i + 1}`}
+              aria-current={i === active ? 'true' : undefined}
+              onClick={() => swiperRef.current?.slideToLoop(i)}
+            />
+          ))}
         </div>
+
+        <button type="button" className={styles.navBtn} onClick={() => swiperRef.current?.slideNext()}>
+          Next
+        </button>
+      </div>
     </section>
   )
 }

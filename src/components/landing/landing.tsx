@@ -1,99 +1,131 @@
+'use client'
 import Image from 'next/image'
-import React, { useEffect, useState } from 'react'
-import "./landing.css"
-import image2 from "../../../public/assets/images/logos/react-2.svg"
-import image3 from "../../../public/assets/images/logos/html-5-logo.svg"
-import image4 from "../../../public/assets/images/logos/Official_CSS_new_Logo.png"
-import image5 from "../../../public/assets/images/logos/logo-javascript.svg"
-import image6 from "../../../public/assets/images/logos/tailwind-css.svg"
-import image7 from "../../../public/assets/images/logos/bootstrap-4.svg"
-import image8 from "../../../public/assets/images/logos/sass-1.svg"
-import image9 from "../../../public/assets/images/logos/icons8-github-100.png"
-import image10 from "../../../public/assets/images/logos/icons8-next.js-100.png"
-import image11 from "../../../public/assets/images/logos/wordpress-icon.svg"
-// import myCv from "../../../public/assets/documents/Moatasim-Ashraf.pdf"
+import React, { useRef } from 'react'
+import styles from './landing.module.css'
+
+import reactLogo from "../../../public/assets/images/logos/react-2.svg"
+import htmlLogo from "../../../public/assets/images/logos/html-5-logo.svg"
+import cssLogo from "../../../public/assets/images/logos/Official_CSS_new_Logo.png"
+import jsLogo from "../../../public/assets/images/logos/logo-javascript.svg"
+import tailwindLogo from "../../../public/assets/images/logos/tailwind-css.svg"
+import bootstrapLogo from "../../../public/assets/images/logos/bootstrap-4.svg"
+import sassLogo from "../../../public/assets/images/logos/sass-1.svg"
+import githubLogo from "../../../public/assets/images/logos/icons8-github-100.png"
+import nextLogo from "../../../public/assets/images/logos/icons8-next.js-100.png"
+import wordpressLogo from "../../../public/assets/images/logos/wordpress-icon.svg"
 import myProfile from "../../../public/assets/images/my-profile.png"
 
 import SocialUl from '../socialUl/socialUl'
 import DownloadButton from '../downloadBtn/downloadBtn'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faAnglesDown } from '@fortawesome/free-solid-svg-icons'
-// import Link from 'next/link'
 
+const RESUME_URL = "https://drive.google.com/file/d/1OOvgDG81ZoGjyR5AsUEG-IuxIjZ1jQ9E/view?usp=sharing"
 
+const stack = [
+  { name: "Next.js", src: nextLogo },
+  { name: "React", src: reactLogo },
+  { name: "JavaScript", src: jsLogo },
+  { name: "HTML5", src: htmlLogo },
+  { name: "CSS3", src: cssLogo },
+  { name: "Tailwind", src: tailwindLogo },
+  { name: "Bootstrap", src: bootstrapLogo },
+  { name: "Sass", src: sassLogo },
+  { name: "GitHub", src: githubLogo },
+  { name: "WordPress", src: wordpressLogo },
+]
+
+// each line: [indent level, content]
+const S = ({ c, children }: { c: string; children: React.ReactNode }) => <span className={styles[c]}>{children}</span>
+const codeLines = [
+  [0, <><S c="kw">const</S> <S c="fn">developer</S> = {"{"}</>],
+  [1, <>name: <S c="str">"Moatasim Ashraf"</S>,</>],
+  [1, <>role: <S c="str">"Front-End Developer"</S>,</>],
+  [1, <>focus: [<S c="str">"Next.js"</S>, <S c="str">"React"</S>],</>],
+  [1, <>styling: [</>],
+  [2, <><S c="str">"Tailwind CSS"</S>,</>],
+  [2, <><S c="str">"Sass"</S>,</>],
+  [2, <><S c="str">"Bootstrap"</S>,</>],
+  [1, <>],</>],
+  [1, <>freelance: <S c="bool">true</S>,</>],
+  [0, <>{"}"}<span className={styles.caret} /></>],
+]
 
 const Landing = () => {
-    const [loaded, setLoaded] = useState(false)
-    useEffect(() => {
-            setTimeout(() => {
-            setLoaded(true)
-            }, 700);
-    },[])
+  const rootRef = useRef<HTMLElement | null>(null)
+
+  // moves the soft light that follows the cursor across each glass card
+  const handleMove = (e: React.MouseEvent<HTMLElement>) => {
+    rootRef.current?.querySelectorAll<HTMLElement>('[data-glow]').forEach((el) => {
+      const r = el.getBoundingClientRect()
+      el.style.setProperty('--x', `${e.clientX - r.left}px`)
+      el.style.setProperty('--y', `${e.clientY - r.top}px`)
+    })
+  }
+
   return (
-    <section className={loaded ? "landing" + " " + "loaded": "landing"} id="home">
-        <div className="container">
-            <div className="text">
-                <div className="profile">
-                    <Image src={myProfile} alt='Moatasim Ashraf Profile Picture'></Image>
-                </div>
-                <h2>Moatasim Ashraf</h2>
-                <h3>Next.js/React.js Front-End Developer</h3>
-                <div className="skills-icons">
-                    <span>
-                        <Image src={image10} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image2} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image3} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image4} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image5} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image6} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image7} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image8} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image9} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                    <span>
-                        <Image src={image11} alt="Image" loading={"lazy"} width={2000} height={2000}></Image>
-                    </span>
-                </div>
-                <p>
-                No Introductions, here is
-                <a href="#skills"> my work</a>
-                </p>
-                <p>
-                And here is
-                <a
-                    className="resume-link"
-                    // href={"../../../public/Moatasim-Ashraf.pdf"}
-                    href={"https://drive.google.com/file/d/1OOvgDG81ZoGjyR5AsUEG-IuxIjZ1jQ9E/view?usp=sharing"}
-                    target="_blank"
-                >
-                    {" "}
-                    my Resume
-                </a>
-                <DownloadButton></DownloadButton>
-                </p>
-                <SocialUl />
+    <section className={styles.landing} id="home" ref={rootRef} onMouseMove={handleMove}>
+      <div className={styles.backdrop} aria-hidden="true">
+        <span className={`${styles.orb} ${styles.orbA}`} />
+        <span className={`${styles.orb} ${styles.orbB}`} />
+        <span className={`${styles.orb} ${styles.orbC}`} />
+        <span className={styles.gridLines} />
+      </div>
+
+      <div className={styles.inner}>
+        <article className={`${styles.glass} ${styles.hero} ${styles.reveal}`} style={{ '--d': '0.05s' } as React.CSSProperties} data-glow>
+          <div className={styles.identity}>
+            <div className={styles.avatar}>
+              <Image src={myProfile} alt="Moatasim Ashraf profile picture" width={96} height={96} priority />
             </div>
-        
+            <p className={styles.status}>Available for freelance projects</p>
+          </div>
+
+          <h1 className={`${styles.name} ${styles.reveal}`} style={{ '--d': '0.2s' } as React.CSSProperties}>Moatasim Ashraf</h1>
+          <h2 className={`${styles.role} ${styles.reveal}`} style={{ '--d': '0.3s' } as React.CSSProperties}>
+            Next.js / React.js Front-End Developer
+          </h2>
+          <p className={`${styles.lead} ${styles.reveal}`} style={{ '--d': '0.4s' } as React.CSSProperties}>
+            No introductions. I build fast, responsive interfaces with Next.js and React,
+            and the projects speak for themselves.
+          </p>
+
+          <div className={`${styles.actions} ${styles.reveal}`} style={{ '--d': '0.5s' } as React.CSSProperties}>
+            <a href="#skills" className={styles.primary}>View my work</a>
+            <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className={styles.secondary}>
+              Open resume
+            </a>
+          </div>
+
+          <div className={`${styles.social} ${styles.reveal}`} style={{ '--d': '0.6s' } as React.CSSProperties}>
+            <SocialUl />
+          </div>
+        </article>
+
+        <aside className={`${styles.glass} ${styles.editor} ${styles.reveal}`} style={{ '--d': '0.25s' } as React.CSSProperties} aria-hidden="true" data-glow>
+          <div className={styles.tabs}>
+            <span className={styles.tab}>developer.ts</span>
+          </div>
+          <pre className={styles.code}>
+            <code>
+              {codeLines.map(([indent, content], i) => (
+                <span key={i} className={`${styles.line} ${styles[`i${indent}`]}`} style={{ '--i': i } as React.CSSProperties}>
+                  {content}
+                </span>
+              ))}
+            </code>
+          </pre>
+        </aside>
+
+        <div className={`${styles.glass} ${styles.marquee} ${styles.reveal}`} style={{ '--d': '0.7s' } as React.CSSProperties} role="group" aria-label="Technologies I work with">
+          <ul className={styles.track}>
+            {[...stack, ...stack].map((tech, i) => (
+              <li key={`${tech.name}-${i}`} className={styles.tech} aria-hidden={i >= stack.length ? "true" : undefined}>
+                <Image src={tech.src} alt="" width={26} height={26} />
+                <span>{tech.name}</span>
+              </li>
+            ))}
+          </ul>
         </div>
-        <a href="#latest" className='down-btn'>
-            <FontAwesomeIcon icon={faAnglesDown} />
-        </a>
+      </div>
     </section>
   )
 }

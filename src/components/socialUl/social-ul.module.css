@@ -1,0 +1,50 @@
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.link {
+  display: inline-block;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #c4cfee;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.25s, background-color 0.25s, border-color 0.25s, color 0.25s;
+}
+
+.link:hover {
+  transform: translateY(-2px);
+  color: #fff;
+  background: rgba(79, 140, 255, 0.22);
+  border-color: rgba(143, 180, 255, 0.55);
+}
+
+.link:focus-visible {
+  outline: 2px solid #ffc857;
+  outline-offset: 3px;
+}
+
+@media (max-width: 30rem) {
+  .list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .link {
+    display: block;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .link { transition: none; }
+  .link:hover { transform: none; }
+}

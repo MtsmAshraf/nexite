@@ -1,0 +1,97 @@
+.footer {
+  position: relative;
+  padding: clamp(2.5rem, 6vw, 4rem) clamp(1rem, 5vw, 3rem) clamp(1.25rem, 3vw, 2rem);
+  background: var(--bg);
+  color: var(--text);
+}
+.footer *, .footer *::before, .footer *::after { box-sizing: border-box; }
+
+/* slow moving light along the top edge */
+.footer::before {
+  content: "";
+  position: absolute; top: 0; left: 0; right: 0; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--blue), var(--teal), var(--violet), transparent);
+  background-size: 200% 100%;
+  animation: slide 10s linear infinite;
+}
+@keyframes slide { to { background-position: -200% 0; } }
+
+.inner { max-width: 1180px; margin-inline: auto; }
+
+/* ---------- glass panel ---------- */
+.glass {
+  border-radius: 22px;
+  border: 1px solid var(--glass-border);
+  background: linear-gradient(135deg, rgba(255,255,255,0.09), rgba(255,255,255,0.025));
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  backdrop-filter: blur(20px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), 0 24px 60px -24px rgba(0,0,0,0.7);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: rgba(22, 30, 66, 0.92); }
+}
+
+.panel {
+  padding: clamp(1.4rem, 4vw, 2.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 1.2fr);
+  gap: clamp(1.75rem, 4vw, 3rem);
+}
+
+/* ---------- brand ---------- */
+.logo { width: clamp(110px, 14vw, 140px); height: auto; display: block; }
+.brand p {
+  margin: 1rem 0 0; max-width: 22rem;
+  font-size: 0.95rem; line-height: 1.7; color: var(--muted);
+}
+
+/* ---------- columns ---------- */
+.heading {
+  margin: 0 0 1rem;
+  font-size: 1rem; font-weight: 600; color: var(--text);
+}
+
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.35rem; }
+.nav a {
+  display: inline-block; padding: 0.25rem 0;
+  color: var(--muted); text-decoration: none; font-size: 0.95rem;
+  background: linear-gradient(var(--blue), var(--blue)) left bottom / 0 1px no-repeat;
+  transition: color 0.25s, background-size 0.3s;
+}
+.nav a:hover { color: var(--text); background-size: 100% 1px; }
+
+.nav a:focus-visible,
+.top:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 4px; }
+
+/* ---------- bottom bar ---------- */
+.bottom {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: clamp(1.1rem, 3vw, 1.6rem);
+}
+.bottom p { margin: 0; font-size: 0.875rem; color: var(--muted); }
+.top {
+  font-size: 0.875rem; color: var(--muted); text-decoration: none;
+  padding: 0.35rem 0.9rem; border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.05);
+  transition: color 0.25s, background-color 0.25s, border-color 0.25s;
+}
+.top:hover { color: var(--text); background: rgba(79,140,255,0.2); border-color: rgba(143,180,255,0.5); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 62rem) {
+  .panel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .brand { grid-column: 1 / -1; }
+}
+@media (max-width: 36rem) {
+  .glass { border-radius: 18px; }
+  .panel { grid-template-columns: minmax(0, 1fr); }
+  .bottom { flex-direction: column; align-items: flex-start; }
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .footer::before { animation: none; }
+  .nav a, .top { transition: none; }
+}
