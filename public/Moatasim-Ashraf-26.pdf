@@ -1,0 +1,540 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/Outlines 9 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/Annots [ 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 19 0 R ]
+>>
+endobj
+5 0 obj
+[ 17 0 R 18 0 R ]
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 16 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057moatasim\055ashraf\056vercel\056app\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 48.51969 742.7033 78.59729 752.5433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057linkedin\056com\057in\057moatasim\055ashraf\05587b203443)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 85.28849 742.7033 116.2845 752.5433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056neurocure\056at\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 197.1965 448.6233 248.3407 458.9433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057smartgeneration\055eg\056com\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 207.2327 413.2233 258.3769 423.5433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057abdalfttah\055academy\056com\057en)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 228.7241 377.8233 279.8683 388.1433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057byte\055eg\056com\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 221.5517 342.4233 272.6959 352.7433 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Length 7783
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 48.51969 782.5433 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 2 Tm /F2 23 Tf 25 TL (MOATASIM ASHRAF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 767.5433 cm
+q
+BT 1 0 0 1 0 3 Tm 13 TL /F2 10 Tf .172549 .4 .541176 rg (FRONTEND DEVELOPER | REACT.JS & NEXT.JS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 741.5433 cm
+q
+BT 1 0 0 1 0 13.8 Tm 11 TL /F1 8.2 Tf .345098 .396078 .454902 rg (moatasimashrafdev@gmail.com | +20 102 499 4652 | 10th of Ramadan City, Egypt) Tj  T* .172549 .4 .541176 rg (Portfolio) Tj .345098 .396078 .454902 rg ( | ) Tj .172549 .4 .541176 rg (LinkedIn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 737.5433 cm
+Q
+q
+1 0 0 1 48.51969 735.7433 cm
+q
+.8 w
+1 J
+.847059 .878431 .909804 RG
+n 0 0 m 498.2362 0 l S
+Q
+Q
+q
+1 0 0 1 48.51969 716.7433 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFILE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 667.9433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 36.2 Tm /F1 8.6 Tf 11.2 TL (Frontend Developer with 4 years of freelance experience building and deploying responsive websites for clients in Egypt, Saudi) Tj T* -0.077161 Tw (Arabia, Austria, and Oman. Focused on React.js and Next.js, with projects across medical, educational, industrial, and e-commerce) Tj T* 0 Tw (use cases. Experienced in multilingual interfaces, responsive UI implementation, website deployment, and) Tj T* (WordPress/WooCommerce customization.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 648.9433 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (CORE SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 583.9433 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 49.8 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F2 8.2 Tf 10.2 TL (Frontend) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87.87402 49.8 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8.2 Tf 10.2 TL (React.js, Next.js, JavaScript \(ES6+\), TypeScript, HTML5, CSS3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 37.6 cm
+q
+BT 1 0 0 1 0 2 Tm 10.2 TL /F2 8.2 Tf .133333 .168627 .207843 rg (UI & Styling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87.87402 37.6 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8.2 Tf 10.2 TL (Tailwind CSS, Sass, Bootstrap, responsive web design) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 25.4 cm
+q
+BT 1 0 0 1 0 2 Tm 10.2 TL /F2 8.2 Tf .133333 .168627 .207843 rg (State & Tools) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87.87402 25.4 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8.2 Tf 10.2 TL (Redux, Git, GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 13.2 cm
+q
+BT 1 0 0 1 0 2 Tm 10.2 TL /F2 8.2 Tf .133333 .168627 .207843 rg (CMS & E-commerce) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87.87402 13.2 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8.2 Tf 10.2 TL (WordPress, WooCommerce, website customization, online store interfaces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F2 8.2 Tf 10.2 TL (Delivery) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87.87402 1 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8.2 Tf 10.2 TL (Website deployment, performance fundamentals, SEO basics) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 48.51969 564.9433 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 549.7433 cm
+q
+BT 1 0 0 1 0 2.6 Tm 11.2 TL /F2 8.6 Tf .133333 .168627 .207843 rg (Freelance Frontend Developer) Tj /F1 8.6 Tf ( | 2022\226Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 537.9433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 9 2.1 Tm /F1 8.2 Tf 10.3 TL -6 0 Td (\177 Build and deploy client websites using React.js and Next.js, translating project requirements into responsive user interfaces.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 526.1433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 9 2.1 Tm /F1 8.2 Tf 10.3 TL -6 0 Td (\177 Deliver business, educational, medical, and e-commerce websites, including multilingual experiences and interactive website features.) Tj T* 6 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.51969 504.0433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 9 12.4 Tm /F1 8.2 Tf 10.3 TL -6 0 Td (\177 Develop and customize WordPress websites and WooCommerce product catalogs, including product presentation and WhatsApp) Tj T* 6 0 Td (inquiry flows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 481.9433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 9 12.4 Tm /F1 8.2 Tf 10.3 TL -6 0 Td (\177 Manage freelance delivery from client communication and implementation through revisions, deployment, and post-launch updates) Tj T* 6 0 Td (where required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 462.9433 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 2 Tm /F2 10 Tf 12 TL (SELECTED PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 448.5433 cm
+q
+BT 1 0 0 1 0 1.8 Tm 10.4 TL /F2 8.6 Tf .133333 .168627 .207843 rg (NeuroCure | Medical clinic website | ) Tj .172549 .4 .541176 rg (Live website) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 437.5433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Built a multilingual clinic website using Next.js, supporting English, German, and Arabic experiences.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 426.5433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Implemented booking-related functionality and prescription-renewal workflows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 423.5433 cm
+Q
+q
+1 0 0 1 48.51969 413.1433 cm
+q
+BT 1 0 0 1 0 1.8 Tm 10.4 TL /F2 8.6 Tf .133333 .168627 .207843 rg (Smart Generation | Business website | ) Tj .172549 .4 .541176 rg (Live website) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 402.1433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Developed a company website using Next.js for an electrical solutions and supplies business.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 391.1433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Worked on deployment and server configuration for the live website.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 388.1433 cm
+Q
+q
+1 0 0 1 48.51969 377.7433 cm
+q
+BT 1 0 0 1 0 1.8 Tm 10.4 TL /F2 8.6 Tf .133333 .168627 .207843 rg (Abdalfttah Academy | Educational website | ) Tj .172549 .4 .541176 rg (Live website) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 366.7433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Built a course-focused educational website using Next.js, with course content managed in project data files.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 355.7433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Created a structured experience for presenting courses and directing users to external purchase methods.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 352.7433 cm
+Q
+q
+1 0 0 1 48.51969 342.3433 cm
+q
+BT 1 0 0 1 0 1.8 Tm 10.4 TL /F2 8.6 Tf .133333 .168627 .207843 rg (Byte Store | WordPress / WooCommerce | ) Tj .172549 .4 .541176 rg (Live website) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 331.3433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Developed a computer and laptop product catalog using WordPress and WooCommerce.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 320.3433 cm
+q
+.133333 .168627 .207843 rg
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (\177 Customized product presentation and WhatsApp inquiry flows; the site does not use direct online checkout.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 317.3433 cm
+Q
+q
+1 0 0 1 48.51969 298.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf .090196 .196078 .301961 rg (EDUCATION & TRAINING) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 284.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf .133333 .168627 .207843 rg (Computer Science) Tj /F1 8 Tf ( \227 Higher Technology Institute \(HTI\), 10th of Ramadan City, Egypt | Sep 2024\226Present) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 273.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf .133333 .168627 .207843 rg (Web Development Specialization) Tj /F1 8 Tf ( \227 EGFWD Initiative from Udacity | May\226Jul 2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.51969 262.3433 cm
+q
+BT 1 0 0 1 0 2 Tm 10 TL /F2 8 Tf .133333 .168627 .207843 rg (Languages:) Tj /F1 8 Tf ( Arabic, English) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/Length 250
+>>
+stream
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.345098 0.396078 0.454902 rg
+BT
+/F1-0 8.2 Tf
+9.84 TL
+ET
+BT
+1 0 0 1 118.6 744.3972 Tm
+(\174) Tj
+T*
+ET
+0.172549 0.4 0.541176 rg
+BT
+1 0 0 1 123 744.3972 Tm
+(GitHub) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 123 742.7033 148.5184 752.5433 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057MtsmAshraf)
+>>
+/P 4 0 R
+>>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000178 00000 n 
+0000000438 00000 n 
+0000000471 00000 n 
+0000000525 00000 n 
+0000000632 00000 n 
+0000000744 00000 n 
+0000000765 00000 n 
+0000000974 00000 n 
+0000001200 00000 n 
+0000001396 00000 n 
+0000001598 00000 n 
+0000001802 00000 n 
+0000001993 00000 n 
+0000002101 00000 n 
+0000009937 00000 n 
+0000010239 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+10440
+%%EOF

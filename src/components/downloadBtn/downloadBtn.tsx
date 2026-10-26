@@ -5,10 +5,10 @@ import "./download-btn.css"
 const DownloadButton = () => {
   const handleDownload = () => {
 
-    const fileUrl = '/Moatasim-Ashraf.pdf';
+    const fileUrl = '/Moatasim-Ashraf-26.pdf';
     const link = document.createElement('a');
     link.href = fileUrl;
-    link.download = 'Moatasim-Ashraf.pdf';
+    link.download = 'Moatasim-Ashraf-26.pdf';
     link.click();
   };
 
