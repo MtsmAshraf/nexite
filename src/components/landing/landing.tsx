@@ -18,6 +18,8 @@ import myProfile from "../../../public/assets/images/my-profile.png"
 import SocialUl from '../socialUl/socialUl'
 import DownloadButton from '../downloadBtn/downloadBtn'
 
+type CSSVars = React.CSSProperties & { [key: `--${string}`]: string | number }
+
 const RESUME_URL = "https://drive.google.com/file/d/1OOvgDG81ZoGjyR5AsUEG-IuxIjZ1jQ9E/view?usp=sharing"
 
 const stack = [
@@ -34,7 +36,7 @@ const stack = [
 ]
 
 // each line: [indent level, content]
-const S = ({ c, children }) => <span className={styles[c]}>{children}</span>
+const S = ({ c, children }: { c: string; children: React.ReactNode }) => <span className={styles[c]}>{children}</span>
 const codeLines = [
   [0, <><S c="kw">const</S> <S c="fn">developer</S> = {"{"}</>],
   [1, <>name: <S c="str">&quot;Moatasim Ashraf&quot;</S>,</>],
@@ -50,11 +52,11 @@ const codeLines = [
 ]
 
 const Landing = () => {
-  const rootRef = useRef(null)
+  const rootRef = useRef<HTMLElement | null>(null)
 
   // moves the soft light that follows the cursor across each glass card
-  const handleMove = (e) => {
-    rootRef.current?.querySelectorAll('[data-glow]').forEach((el) => {
+  const handleMove = (e: React.MouseEvent<HTMLElement>) => {
+    rootRef.current?.querySelectorAll<HTMLElement>('[data-glow]').forEach((el) => {
       const r = el.getBoundingClientRect()
       el.style.setProperty('--x', `${e.clientX - r.left}px`)
       el.style.setProperty('--y', `${e.clientY - r.top}px`)
@@ -71,7 +73,7 @@ const Landing = () => {
       </div>
 
       <div className={styles.inner}>
-        <article className={`${styles.glass} ${styles.hero} ${styles.reveal}`} style={{ '--d': '0.05s' }} data-glow>
+        <article className={`${styles.glass} ${styles.hero} ${styles.reveal}`} style={{ '--d': '0.05s' } as CSSVars} data-glow>
           <div className={styles.identity}>
             <div className={styles.avatar}>
               <Image src={myProfile} alt="Moatasim Ashraf profile picture" width={96} height={96} priority />
@@ -79,16 +81,16 @@ const Landing = () => {
             <p className={styles.status}>Available for freelance projects</p>
           </div>
 
-          <h1 className={`${styles.name} ${styles.reveal}`} style={{ '--d': '0.2s' }}>Moatasim Ashraf</h1>
-          <h2 className={`${styles.role} ${styles.reveal}`} style={{ '--d': '0.3s' }}>
+          <h1 className={`${styles.name} ${styles.reveal}`} style={{ '--d': '0.2s' } as CSSVars}>Moatasim Ashraf</h1>
+          <h2 className={`${styles.role} ${styles.reveal}`} style={{ '--d': '0.3s' } as CSSVars}>
             Next.js / React.js Front-End Developer
           </h2>
-          <p className={`${styles.lead} ${styles.reveal}`} style={{ '--d': '0.4s' }}>
+          <p className={`${styles.lead} ${styles.reveal}`} style={{ '--d': '0.4s' } as CSSVars}>
             No introductions. I build fast, responsive interfaces with Next.js and React,
             and the projects speak for themselves.
           </p>
 
-          <div className={`${styles.actions} ${styles.reveal}`} style={{ '--d': '0.5s' }}>
+          <div className={`${styles.actions} ${styles.reveal}`} style={{ '--d': '0.5s' } as CSSVars}>
             <a href="#skills" className={styles.primary}>View my work</a>
             <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className={styles.secondary}>
               Open resume
@@ -96,19 +98,19 @@ const Landing = () => {
             <div className={styles.download}><DownloadButton /></div>
           </div>
 
-          <div className={`${styles.social} ${styles.reveal}`} style={{ '--d': '0.6s' }}>
+          <div className={`${styles.social} ${styles.reveal}`} style={{ '--d': '0.6s' } as CSSVars}>
             <SocialUl />
           </div>
         </article>
 
-        <aside className={`${styles.glass} ${styles.editor} ${styles.reveal}`} style={{ '--d': '0.25s' }} aria-hidden="true" data-glow>
+        <aside className={`${styles.glass} ${styles.editor} ${styles.reveal}`} style={{ '--d': '0.25s' } as CSSVars} aria-hidden="true" data-glow>
           <div className={styles.tabs}>
             <span className={styles.tab}>developer.ts</span>
           </div>
           <pre className={styles.code}>
             <code>
               {codeLines.map(([indent, content], i) => (
-                <span key={i} className={`${styles.line} ${styles[`i${indent}`]}`} style={{ '--i': i }}>
+                <span key={i} className={`${styles.line} ${styles[`i${indent}`]}`} style={{ '--i': i } as CSSVars}>
                   {content}
                 </span>
               ))}
@@ -116,7 +118,7 @@ const Landing = () => {
           </pre>
         </aside>
 
-        <div className={`${styles.glass} ${styles.marquee} ${styles.reveal}`} style={{ '--d': '0.7s' }} role="group" aria-label="Technologies I work with">
+        <div className={`${styles.glass} ${styles.marquee} ${styles.reveal}`} style={{ '--d': '0.7s' } as CSSVars} role="group" aria-label="Technologies I work with">
           <ul className={styles.track}>
             {[...stack, ...stack].map((tech, i) => (
               <li key={`${tech.name}-${i}`} className={styles.tech} aria-hidden={i >= stack.length ? "true" : undefined}>
