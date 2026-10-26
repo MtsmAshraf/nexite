@@ -95,7 +95,6 @@ const Landing = () => {
             <a href={RESUME_URL} target="_blank" rel="noopener noreferrer" className={styles.secondary}>
               Open resume
             </a>
-            <div className={styles.download}><DownloadButton /></div>
           </div>
 
           <div className={`${styles.social} ${styles.reveal}`} style={{ '--d': '0.6s' } as CSSVars}>
