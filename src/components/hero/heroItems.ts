@@ -33,6 +33,7 @@ import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
 import nova from "../../../public/assets/images/NOVA.jpeg"
+import laptopya from "../../../public/assets/images/laptopya.png"
 import gictStore from "../../../public/assets/images/gict.png"
 
 
@@ -53,6 +54,7 @@ import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
 import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
 import novaLogo from "../../../public/assets/images/nova-logo.png"
+import laptopyaLogo from "../../../public/assets/images/laptopya-logo.webp"
 import gictStoreLogo from "../../../public/assets/images/gict-logo.png"
 
 
@@ -80,7 +82,7 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 18
+    // hightest id => 19
     {
         id: "17",
         title: "NOVA",
@@ -120,6 +122,47 @@ const heroItems : HeroItemT[] = [
         clientStars: [1,2,3,4,5],
         clientRatingAr: "شخص محترف رائع — يتمتع بمرونة كبيرة، وسهل التعامل، ويقدّم دائمًا ما تطلبه بدقة. يبذل جهدًا إضافيًا لفهم احتياجاتك وتقديم حلول قيّمة ومخصصة. جودة الخدمة ممتازة، والأسعار تعكس قيمة رائعة. أوصي به بشدة!",
         clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
+        itemColor: "#415ede"
+    },
+    {
+        id: "19",
+        title: "Laptopya",
+        description: "An E-Commerce website for Laptopya, a company specialized in selling laptops and accessories.",
+        note: "",
+        href: "https://laptopya.vercel.app/",
+        projectLogo: laptopyaLogo,
+        src: laptopya,
+        alt: "Laptopya project",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "Tailwindcss",
+                imgSrc: image14
+            },
+            {
+                id: "4",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "5",
+                name: "Github",
+                imgSrc: image17
+            },
+            {
+                id: "3",
+                name: "Framer Motion",
+                imgSrc: image15
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "",
+        clientRatingEn: "",
         itemColor: "#415ede"
     },
     {

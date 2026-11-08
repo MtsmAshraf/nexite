@@ -25,6 +25,7 @@ import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import nova from "../../../public/assets/images/NOVA.jpeg"
+import laptopya from "../../../public/assets/images/laptopya.png"
 import gictStore from "../../../public/assets/images/gict.png"
 
 export type Project = {
@@ -36,13 +37,20 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 26
+    // hightest id => 27
     {
         id: "25",
         title: "NOVA",
         link: "https://nova-eight-eosin.vercel.app/",
         img: nova
-    },{
+    },
+    {
+        id: "27",
+        title: "Laptopya",
+        link: "https://laptopya.vercel.app/",
+        img: laptopya
+    },
+    {
         id: "13",
         title: "Abdalfttah Academy",
         link: "https://abdalfttah-academy.vercel.app/",
