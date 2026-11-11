@@ -25,13 +25,13 @@ import elNaggar from "../../../public/assets/images/al-nggar.png"
 import icsf from "../../../public/assets/images/icsf.png" 
 import alMahdy from "../../../public/assets/images/al-mahdy.png" 
 import sahlCars from "../../../public/assets/images/sahl-cars.png" 
-import byteStore from "../../../public/assets/images/byte-store.png" 
+// import byteStore from "../../../public/assets/images/byte-store.png" 
 import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmedizin.jpg"
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
-import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
+// import layerXCreations from "../../../public/assets/images/layer-x-creations.png"
 import nova from "../../../public/assets/images/NOVA.jpeg"
 import laptopya from "../../../public/assets/images/laptopya.png"
 import gictStore from "../../../public/assets/images/gict.png"
@@ -46,13 +46,13 @@ import tripleCleanLogo from "../../../public/assets/images/tri-logo-removebg-hd.
 import icsfLogo from "../../../public/assets/images/icsf-logo.png"
 import alMahdyLogo from "../../../public/assets/images/al-mahdy-logo.png"
 import sahlCarsLogo from "../../../public/assets/images/sahl-cars-logo.webp"
-import byteStoreLogo from "../../../public/assets/images/byte-store-logo.png"
+// import byteStoreLogo from "../../../public/assets/images/byte-store-logo.png"
 import schilddruesenmedizinLogo from "../../../public/assets/images/schilddruesenmedizin-logo.webp"
 import neuroCureLogo from "../../../public/assets/images/neurocure-logo.png"
 import amgoeLogo from "../../../public/assets/images/AMGOE-logo.png"
 import neoBoneLogo from "../../../public/assets/images/neo-bone-logo.png"
 import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
-import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
+// import layerxCreationsLogo from "../../../public/assets/images/layer-x-creations-logo.png"
 import novaLogo from "../../../public/assets/images/nova-logo.png"
 import laptopyaLogo from "../../../public/assets/images/laptopya-logo.webp"
 import gictStoreLogo from "../../../public/assets/images/gict-logo.png"
@@ -206,66 +206,66 @@ const heroItems : HeroItemT[] = [
         clientRatingEn: "An amazing professional — incredibly flexible, approachable, and always delivers exactly what you ask for. He go above and beyond to understand your needs and provide valuable, tailored solutions. The quality of service is outstanding, and the pricing reflects great value. Highly recommended!",
         itemColor: "#415ede"
     },
-    {
-        id: "15",
-        title: "Layer X Creations",
-        description: "A website for Layer X Creations, a company specialized in creating and selling 3D printed products in Egypt",
-        href: "https://layerx-creations.com/",
-        projectLogo: layerxCreationsLogo,
-        src: layerXCreations,
-        alt: "Layer X Creations Project",
-        techUsed: [
-            {
-                id: "1",
-                name: "WordPress",
-                imgSrc: wordpress
-            },
-            {
-                id: "2",
-                name: "Elementor",
-                imgSrc: elementor
-            },
-            {
-                id: "3",
-                name: "Hostinger",
-                imgSrc: hostinger
-            }
-        ],
-        clientStars: [1,2,3,4,5],
-        clientRatingAr: "عمل احترافي رائع، سريع الاستجابة، ومتعاون للغاية. قدم المشروع في الوقت المحدد وتجاوز توقعاتنا. أوصي به بشدة!",
-        clientRatingEn: "Great work, very professional and responsive. Delivered the project on time and exceeded our expectations. Highly recommended!",
-        itemColor: "#0f418e"
-    },
-    {
-        id: "10",
-        title: "Byte Store",
-        description: "A PC store, specialized in used and new PCs and laptops and their accessories ",
-        href: "https://byte-eg.com/",
-        projectLogo: byteStoreLogo,
-        src: byteStore,
-        alt: "Byte Store Project",
-        techUsed: [
-            {
-                id: "1",
-                name: "WordPress",
-                imgSrc: wordpress
-            },
-            {
-                id: "2",
-                name: "Elementor",
-                imgSrc: elementor
-            },
-            {
-                id: "3",
-                name: "Hostinger",
-                imgSrc: hostinger
-            }
-        ],
-        clientStars: [1,2,3,4,5],
-        clientRatingAr: "",
-        clientRatingEn: "",
-        itemColor: "#1c3055"
-    },
+    // {
+    //     id: "15",
+    //     title: "Layer X Creations",
+    //     description: "A website for Layer X Creations, a company specialized in creating and selling 3D printed products in Egypt",
+    //     href: "https://layerx-creations.com/",
+    //     projectLogo: layerxCreationsLogo,
+    //     src: layerXCreations,
+    //     alt: "Layer X Creations Project",
+    //     techUsed: [
+    //         {
+    //             id: "1",
+    //             name: "WordPress",
+    //             imgSrc: wordpress
+    //         },
+    //         {
+    //             id: "2",
+    //             name: "Elementor",
+    //             imgSrc: elementor
+    //         },
+    //         {
+    //             id: "3",
+    //             name: "Hostinger",
+    //             imgSrc: hostinger
+    //         }
+    //     ],
+    //     clientStars: [1,2,3,4,5],
+    //     clientRatingAr: "عمل احترافي رائع، سريع الاستجابة، ومتعاون للغاية. قدم المشروع في الوقت المحدد وتجاوز توقعاتنا. أوصي به بشدة!",
+    //     clientRatingEn: "Great work, very professional and responsive. Delivered the project on time and exceeded our expectations. Highly recommended!",
+    //     itemColor: "#0f418e"
+    // },
+    // {
+    //     id: "10",
+    //     title: "Byte Store",
+    //     description: "A PC store, specialized in used and new PCs and laptops and their accessories ",
+    //     href: "https://byte-eg.com/",
+    //     projectLogo: byteStoreLogo,
+    //     src: byteStore,
+    //     alt: "Byte Store Project",
+    //     techUsed: [
+    //         {
+    //             id: "1",
+    //             name: "WordPress",
+    //             imgSrc: wordpress
+    //         },
+    //         {
+    //             id: "2",
+    //             name: "Elementor",
+    //             imgSrc: elementor
+    //         },
+    //         {
+    //             id: "3",
+    //             name: "Hostinger",
+    //             imgSrc: hostinger
+    //         }
+    //     ],
+    //     clientStars: [1,2,3,4,5],
+    //     clientRatingAr: "",
+    //     clientRatingEn: "",
+    //     itemColor: "#1c3055"
+    // },
     {
         id: "18",
         title: "GICT Store",

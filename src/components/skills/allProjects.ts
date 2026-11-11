@@ -17,12 +17,12 @@ import ramadanNight from "../../../public/assets/images/ramadan-nights-bg.webp"
 import icsf from "../../../public/assets/images/icsf.png"
 import alMahdy from "../../../public/assets/images/al-mahdy.png"
 import sahlCars from "../../../public/assets/images/sahl-cars.png"
-import byteStore from "../../../public/assets/images/byte-store.png"
+// import byteStore from "../../../public/assets/images/byte-store.png"
 import schilddruesenmedizin from "../../../public/assets/images/schilddruesenmedizin.jpg"
 import neuroCure from "../../../public/assets/images/neurocure.jpg"
 import amgoe from "../../../public/assets/images/amgo.jpg"
 import neoBone from "../../../public/assets/images/neo-bone.jpg"
-import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
+// import layerxCreations from "../../../public/assets/images/layer-x-creations.png"
 import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import nova from "../../../public/assets/images/NOVA.jpeg"
 import laptopya from "../../../public/assets/images/laptopya.png"
@@ -56,18 +56,18 @@ const allProjects : Project[] = [
         link: "https://abdalfttah-academy.vercel.app/",
         img: abdalfttahAcademy
     },
-    {
-        id: "23",
-        title: "Layer X Creations",
-        link: "https://layerx-creations.com/",
-        img: layerxCreations
-    },
-    {
-        id: "18",
-        title: "Byte Store",
-        link: "https://byte-eg.com/",
-        img: byteStore
-    },
+    // {
+    //     id: "23",
+    //     title: "Layer X Creations",
+    //     link: "https://layerx-creations.com/",
+    //     img: layerxCreations
+    // },
+    // {
+    //     id: "18",
+    //     title: "Byte Store",
+    //     link: "https://byte-eg.com/",
+    //     img: byteStore
+    // },
     {
         id: "26",
         title: "GICT Store",

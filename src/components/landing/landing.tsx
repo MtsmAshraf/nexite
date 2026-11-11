@@ -20,7 +20,7 @@ import DownloadButton from '../downloadBtn/downloadBtn'
 
 type CSSVars = React.CSSProperties & { [key: `--${string}`]: string | number }
 
-const RESUME_URL = "https://drive.google.com/file/d/1OOvgDG81ZoGjyR5AsUEG-IuxIjZ1jQ9E/view?usp=sharing"
+const RESUME_URL = "https://drive.google.com/file/d/1Tt5FsIkkuUcVnPObjB2Q-e5dzvI5OLOi/view?usp=sharing"
 
 const stack = [
   { name: "Next.js", src: nextLogo },
