@@ -16,7 +16,6 @@ import wordpressLogo from "../../../public/assets/images/logos/wordpress-icon.sv
 import myProfile from "../../../public/assets/images/my-profile.png"
 
 import SocialUl from '../socialUl/socialUl'
-import DownloadButton from '../downloadBtn/downloadBtn'
 
 type CSSVars = React.CSSProperties & { [key: `--${string}`]: string | number }
 
