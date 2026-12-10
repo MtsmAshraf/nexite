@@ -35,6 +35,7 @@ import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import nova from "../../../public/assets/images/NOVA.jpeg"
 import laptopya from "../../../public/assets/images/laptopya.png"
 import gictStore from "../../../public/assets/images/gict.png"
+import ibtikar from "../../../public/assets/images/ibtikar.png"
 
 
 import abdelfttahLogo from "../../../public/assets/images/image-removebg-preview.png"
@@ -56,6 +57,7 @@ import elnagarLogo from "../../../public/assets/images/elnagar-logo.png"
 import novaLogo from "../../../public/assets/images/nova-logo.png"
 import laptopyaLogo from "../../../public/assets/images/laptopya-logo.webp"
 import gictStoreLogo from "../../../public/assets/images/gict-logo.png"
+import ibtikarLogo from "../../../public/assets/images/ibtikar-logo.png"
 
 
 
@@ -82,7 +84,7 @@ export type HeroItemT = {
 }
 
 const heroItems : HeroItemT[] = [
-    // hightest id => 19
+    // hightest id => 20
     {
         id: "17",
         title: "NOVA",
@@ -164,6 +166,48 @@ const heroItems : HeroItemT[] = [
         clientRatingAr: "",
         clientRatingEn: "",
         itemColor: "#415ede"
+    },
+    
+    {
+        id: "20",
+        title: "Ibtikar",
+        description: "Website for Ibtikar, a company specialized in Advertising and Marketing in Egypt",
+        note: "",
+        href: "https://ibtikar-adv.com/",
+        projectLogo: ibtikarLogo,
+        src: ibtikar,
+        alt: "Ibtikar project",
+        techUsed: [
+            {
+                id: "1",
+                name: "Next.js",
+                imgSrc: image20
+            },
+            {
+                id: "2",
+                name: "Cloudeflare",
+                imgSrc: image14
+            },
+            {
+                id: "3",
+                name: "CSS",
+                imgSrc: image15
+            },
+            {
+                id: "4",
+                name: "TypeScript",
+                imgSrc: image21
+            },
+            {
+                id: "5",
+                name: "Github",
+                imgSrc: image17
+            },
+        ],
+        clientStars: [1,2,3,4,5],
+        clientRatingAr: "",
+        clientRatingEn: "",
+        itemColor: "#002e5e"
     },
     {
         id: "5",

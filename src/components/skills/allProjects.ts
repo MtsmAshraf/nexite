@@ -27,6 +27,7 @@ import elnagar from "../../../public/assets/images/elnagartravel.jpg"
 import nova from "../../../public/assets/images/NOVA.jpeg"
 import laptopya from "../../../public/assets/images/laptopya.png"
 import gictStore from "../../../public/assets/images/gict.png"
+import ibtikar from "../../../public/assets/images/ibtikar.png"
 
 export type Project = {
     id: string,
@@ -37,12 +38,24 @@ export type Project = {
 
 
 const allProjects : Project[] = [
-    // hightest id => 27
+    // hightest id => 28
     {
         id: "25",
         title: "NOVA",
         link: "https://nova-eight-eosin.vercel.app/",
         img: nova
+    },
+    {
+        id: "20",
+        title: "NeuroCure",
+        link: "https://www.neurocure.at/",
+        img: neuroCure
+    },
+    {
+        id: "28",
+        title: "Ibtikar",
+        link: "https://www.ibtikar-adv.com/",
+        img: ibtikar
     },
     {
         id: "27",
@@ -79,12 +92,6 @@ const allProjects : Project[] = [
         title: "Thrive AI",
         link: "https://thrive-ai-nine.vercel.app/",
         img: thriveAi
-    },
-    {
-        id: "20",
-        title: "NeuroCure",
-        link: "https://www.neurocure.at/",
-        img: neuroCure
     },
     {
         id: "24",
