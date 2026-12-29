@@ -3,7 +3,7 @@ import styles from './social-ul.module.css'
 
 const links = [
   { label: "Email", href: "mailto:mo32000a@gmail.com", external: false },
-  { label: "Phone", href: "tel:+201014589984", external: false },
+  { label: "Phone", href: "tel:+201024994652", external: false },
   { label: "WhatsApp", href: "https://wa.me/201024994652", external: true },
   { label: "GitHub", href: "https://github.com/MtsmAshraf", external: true },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/moatasim-ashraf-87b203443/", external: true },

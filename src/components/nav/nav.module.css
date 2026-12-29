@@ -16,9 +16,11 @@
   backdrop-filter: blur(20px) saturate(150%);
   box-shadow: inset 0 1px 0 rgba(255,255,255,0.18), 0 18px 44px -18px rgba(0,0,0,0.8);
 
-  /* slides in after the page intro has played */
-  animation: drop 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 1.2s both;
 }
+
+/* hidden while the loader is on screen, then slides in */
+.waiting { opacity: 0; transform: translateY(var(--hide)); pointer-events: none; }
+.visible { animation: drop 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s both; }
 .nav *, .nav *::before, .nav *::after { box-sizing: border-box; }
 
 @keyframes drop {
@@ -82,15 +84,19 @@
   .short { display: inline; }
   .list { padding: 0.3rem; gap: 0; }
   .indicator { top: 0.3rem; bottom: 0.3rem; }
-  .link { padding: 0.6rem 0.75rem; font-size: 0.82rem; }
+  /* six links have to fit on one line */
+  .link { padding: 0.6rem 0.55rem; font-size: 0.8rem; }
 }
-
+@media (max-width: 26rem) {
+  .link { padding: 0.55rem 0.45rem; font-size: 0.76rem; }
+}
 @media (max-width: 22rem) {
-  .link { padding: 0.55rem 0.55rem; font-size: 0.78rem; }
+  .link { padding: 0.5rem 0.38rem; font-size: 0.72rem; }
 }
 
 /* ---------- reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .nav { animation: none; }
+  .waiting { transform: none; }
+  .visible { animation: none; }
   .ready .indicator, .link { transition: none; }
 }

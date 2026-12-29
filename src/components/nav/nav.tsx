@@ -2,8 +2,10 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react'
 import styles from './nav.module.css'
 
+// keep this in the same order as the sections on the page
 const links = [
   { id: "home", label: "Home", short: "Home" },
+  { id: "solutions", label: "Solutions", short: "Services" },
   { id: "latest", label: "Latest", short: "Latest" },
   { id: "skills", label: "Work", short: "Work" },
   { id: "testimonials", label: "Testimonials", short: "Reviews" },
@@ -15,6 +17,29 @@ const Nav = () => {
   const linkRefs = useRef<(HTMLAnchorElement | null)[]>([])
   const [active, setActive] = useState("home")
   const [ready, setReady] = useState(false)
+  const [waiting, setWaiting] = useState(true)   // stays hidden until the loader has left
+
+  // slide the nav in only after the loader curtain has lifted
+  useEffect(() => {
+    const root = document.documentElement
+    const loaderGone = () => root.dataset.loaded === 'true' || !document.querySelector('[data-loader]')
+    if (loaderGone()) {
+      setWaiting(false)
+      return
+    }
+    const observer = new MutationObserver(() => {
+      if (loaderGone()) {
+        setWaiting(false)
+        observer.disconnect()
+      }
+    })
+    observer.observe(root, { attributes: true, attributeFilter: ['data-loaded'] })
+    const fallback = setTimeout(() => setWaiting(false), 6000) // never stay hidden
+    return () => {
+      observer.disconnect()
+      clearTimeout(fallback)
+    }
+  }, [])
 
   // highlight the section that is crossing the middle of the screen
   useEffect(() => {
@@ -55,7 +80,7 @@ const Nav = () => {
   }, [moveIndicator])
 
   return (
-    <nav className={styles.nav} aria-label="Primary">
+    <nav className={`${styles.nav} ${waiting ? styles.waiting : styles.visible}`} aria-label="Primary">
       <ul ref={listRef} className={`${styles.list} ${ready ? styles.ready : ''}`}>
         <li className={styles.indicator} aria-hidden="true" />
         {links.map((link, i) => (

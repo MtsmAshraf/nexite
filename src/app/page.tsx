@@ -12,6 +12,7 @@ import Contact from "@/components/contact/contact";
 import Footer from "@/components/footer/footer";
 // import HScrollbar from "@/components/hScrollbar/hScrollbar";
 import Loader from "@/components/loader/loader";
+import Solutions from "@/components/Solutions/Solutions";
 // import SwiperC from "@/components/swiper/swiper";
 
 
@@ -28,6 +29,7 @@ export default function Home() {
         <Nav />
         <Landing />
         <Hero />
+        <Solutions />
         <Skills />
         <Testimonials />
         <Contact />

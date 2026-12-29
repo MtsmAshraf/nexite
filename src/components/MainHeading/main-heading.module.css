@@ -23,11 +23,15 @@
               filter 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+/* Arabic: no letter-spacing (it breaks joined letters) and more line height so the
+   gradient text does not cut off tall letters */
+.heading:lang(ar) { letter-spacing: 0; line-height: 1.5; }
+
 /* underline bar that draws itself */
 .heading::after {
   content: "";
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   bottom: 0;
   height: 3px;
   width: 0;
