@@ -50,4 +50,4 @@
 @media (prefers-reduced-motion: reduce) {
   .heading { opacity: 1; transform: none; filter: none; transition: none; }
   .heading::after { width: clamp(3.5rem, 9vw, 5.5rem); transition: none; }
-}
+} 
